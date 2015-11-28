@@ -1,1 +1,1 @@
-[2014.11.30] 在ubuntu上搭建一个自己的免费vpn
+### [2014.11.30] [在ubuntu上搭建一个自己的免费vpn](https://github.com/a598799539/a598799539.github.io/wiki/%E5%9C%A8ubuntu%E4%B8%8A%E6%90%AD%E5%BB%BA%E4%B8%80%E4%B8%AA%E8%87%AA%E5%B7%B1%E7%9A%84%E5%85%8D%E8%B4%B9vpn)
